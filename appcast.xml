@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Derivative</title>
         <item>
-            <title>0.1.0-preview.6</title>
-            <pubDate>Tue, 08 Dec 2026 03:13:52 -0500</pubDate>
+            <title>0.1.0-preview.7</title>
+            <pubDate>Tue, 08 Dec 2026 12:33:18 -0500</pubDate>
             <link>https://derivativebrowser.com</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.6</sparkle:fullReleaseNotesLink>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.1.0-preview.6</sparkle:shortVersionString>
+            <sparkle:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.7</sparkle:fullReleaseNotesLink>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-preview.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.6/Derivative-0.1.0-preview.6-macos-arm64.dmg" length="165544868" type="application/octet-stream" sparkle:edSignature="uy2ClaNi9cPMWBl28vKendQIKTBp/a4mLZVV6k4ovIBwfoEctn9QuGoZcKD+JC+uBAv6kgHMD/SS1/c0tQBGAg=="></enclosure>
+            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.7/Derivative-0.1.0-preview.7-macos-arm64.dmg" length="165552403" type="application/octet-stream" sparkle:edSignature="xLEB0qTlTRJD30Hpz5DApGJQXGJLZLoHJqVOb/ZhjRt5qrwbewGlKFbXabRhgLVHjRPPUkq/DH4UqL7V23fwAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6Qv0gJIW0otCP0JCkYFMiwQ7fw2hXyXircSHnIoaOaXajQ1R8tlW2XstDjweCmzWIPBa5WUX8UTXFF6oWxbFCA==
+edSignature: bepihG1D7fEOLak0ZNZUh53vfrqKQr57tCG8iHIm0YEx1ddjMlyCspwHk7sYxZdX16hr5iXnu1c7xS96qIPdDw==
 length: 1373
 -->
