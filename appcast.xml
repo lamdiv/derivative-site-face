@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Derivative</title>
         <item>
-            <title>0.1.0-preview.7</title>
-            <pubDate>Tue, 08 Dec 2026 12:33:18 -0500</pubDate>
+            <title>0.1.0-preview.8</title>
+            <pubDate>Tue, 08 Dec 2026 15:13:37 -0500</pubDate>
             <link>https://derivativebrowser.com</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.7</sparkle:fullReleaseNotesLink>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.1.0-preview.7</sparkle:shortVersionString>
+            <sparkle:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.8</sparkle:fullReleaseNotesLink>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-preview.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.7/Derivative-0.1.0-preview.7-macos-arm64.dmg" length="165552403" type="application/octet-stream" sparkle:edSignature="xLEB0qTlTRJD30Hpz5DApGJQXGJLZLoHJqVOb/ZhjRt5qrwbewGlKFbXabRhgLVHjRPPUkq/DH4UqL7V23fwAw=="></enclosure>
+            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.8/Derivative-0.1.0-preview.8-macos-arm64.dmg" length="165552997" type="application/octet-stream" sparkle:edSignature="PHTgmWcjDq7AySlonz5ogCMjzXJ5H+vn78GQMGsB+64UqgKhOpzexDsh65qelOyTTKF2/oAn6E1hwas2W5oiDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bepihG1D7fEOLak0ZNZUh53vfrqKQr57tCG8iHIm0YEx1ddjMlyCspwHk7sYxZdX16hr5iXnu1c7xS96qIPdDw==
+edSignature: o6jclNf2n5feEJc496X9nUvT8zlPbNzcjaK1s0UzpzhSqSQyXZE0dD1m+Vuc/JTtF9kyuy8ZR8Iejoe99nKmCw==
 length: 1373
 -->
