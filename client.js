@@ -1,40 +1,48 @@
 document.querySelector('#year').textContent = new Date().getFullYear();
-const sceneTabs = [...document.querySelectorAll('[data-scene]')];
-const captions = { search: 'Search the web, find a tab, or run a command.', appearance: 'Native controls. Five Space colors. A look that feels like you.' };
-function selectScene(tab, focus = false) {
-  for (const item of sceneTabs) {
-    const selected = item === tab;
-    item.setAttribute('aria-selected', String(selected));
-    item.tabIndex = selected ? 0 : -1;
-    document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
-  }
-  document.querySelector('#scene-caption').textContent = captions[tab.dataset.scene];
-  if (focus) tab.focus();
+
+// The ten Space themes, copied from the browser's AppearanceTheme.swift:
+// [name, accent, glow, light surface, dark surface, light sidebar, dark sidebar]
+const themes = [
+  ['Lavender', '#8B5CF6', '#EC4899', '#F6F2FF', '#1E1830', '#E6DCFF', '#2B2145'],
+  ['Ocean', '#3B82F6', '#06B6D4', '#F0F6FF', '#141B2B', '#D6E6FF', '#1B2944'],
+  ['Mint', '#10B981', '#06B6D4', '#F0FBF6', '#131F1B', '#D3F4E5', '#17312A'],
+  ['Aurora', '#14B8A6', '#8B5CF6', '#EFFCFA', '#121E22', '#CCF4EE', '#173236'],
+  ['Midnight', '#6366F1', '#0EA5E9', '#F2F3FF', '#12142A', '#DADDFF', '#1C2047'],
+  ['Rose', '#EC4899', '#8B5CF6', '#FFF1F7', '#25151F', '#FFD3E6', '#3B1C31'],
+  ['Sunset', '#F43F5E', '#F59E0B', '#FFF2F0', '#24161A', '#FFD6D2', '#3D1F24'],
+  ['Coral', '#F97362', '#F59E0B', '#FFF4EF', '#23181A', '#FFDCD0', '#3A2320'],
+  ['Amber', '#F59E0B', '#F97316', '#FFF9EB', '#221C12', '#FDECC0', '#3A2D15'],
+  ['Graphite', '#64748B', '#94A3B8', '#F5F7FA', '#181B21', '#E1E6ED', '#252A33']
+];
+
+const win = document.querySelector('#window');
+const dots = document.querySelector('#themes');
+const label = document.querySelector('#theme-label');
+
+function apply([name, accent, glow, bgLight, bgDark, sbLight, sbDark]) {
+  const vars = { '--accent': accent, '--glow': glow, '--bg-light': bgLight, '--bg-dark': bgDark, '--sb-light': sbLight, '--sb-dark': sbDark };
+  for (const [key, value] of Object.entries(vars)) win.style.setProperty(key, value);
+  label.textContent = name;
+  for (const button of dots.children) button.setAttribute('aria-pressed', String(button.dataset.name === name));
 }
-sceneTabs.forEach((tab, index) => {
-  tab.addEventListener('click', () => selectScene(tab));
-  tab.addEventListener('keydown', event => {
-    let next;
-    if (event.key === 'ArrowRight') next = (index + 1) % sceneTabs.length;
-    if (event.key === 'ArrowLeft') next = (index - 1 + sceneTabs.length) % sceneTabs.length;
-    if (event.key === 'Home') next = 0;
-    if (event.key === 'End') next = sceneTabs.length - 1;
-    if (next !== undefined) { event.preventDefault(); selectScene(sceneTabs[next], true); }
-  });
+
+for (const theme of themes) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.dataset.name = theme[0];
+  button.setAttribute('aria-label', theme[0]);
+  button.style.setProperty('--a', theme[1]);
+  button.style.setProperty('--g', theme[2]);
+  button.addEventListener('click', () => apply(theme));
+  dots.append(button);
+}
+apply(themes[0]);
+
+const mode = document.querySelector('#mode');
+mode.addEventListener('click', () => {
+  const dark = mode.getAttribute('aria-pressed') !== 'true';
+  mode.setAttribute('aria-pressed', String(dark));
+  mode.setAttribute('aria-label', dark ? 'Dark mode' : 'Light mode');
+  win.classList.toggle('theme-dark', dark);
+  win.classList.toggle('theme-light', !dark);
 });
-// These values come directly from the native browser's SpacePalette.
-const palettes = {
-  sky: ['#85a9cf', '#f0f3f8', '#d1dfef', '#315b83'],
-  lilac: ['#aa8fcb', '#f4f1f8', '#ddd3ed', '#71528f'],
-  mint: ['#79b49e', '#f0f4f1', '#d0e5dd', '#396d59'],
-  peach: ['#ce9e82', '#f8f3ef', '#efd8c9', '#87573d'],
-  rose: ['#c98fa9', '#f7f0f3', '#e9cedb', '#8c4f6b']
-};
-const swatches = [...document.querySelectorAll('[data-color]')];
-swatches.forEach(button => button.addEventListener('click', () => {
-  const preview = document.querySelector('.space-preview');
-  ['--accent', '--tint', '--sidebar', '--action'].forEach((property, i) => preview.style.setProperty(property, palettes[button.dataset.color][i]));
-  swatches.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  document.querySelector('.color-name').textContent = button.getAttribute('aria-label');
-  document.querySelector('#preview-color-name').textContent = button.getAttribute('aria-label');
-}));

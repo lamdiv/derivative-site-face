@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<meta name="description" content="Meet Derivative. An open source browser for Mac, with native controls, colorful Spaces, and room for your everyday browsing.">
-<title>Derivative — Your browser. Your space.</title>
+<meta name="theme-color" content="#120e22">
+<meta name="description" content="Derivative is an open source browser for Mac. Colorful Spaces, Arc-style favorites, a command bar for everything, and a calm dark mode.">
+<title>Derivative — A calmer way to browse on Mac</title>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -13,44 +13,147 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="masthead">
-<header class="nav">
-<a class="brand" href="#" aria-label="Derivative home"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M41 12v28c0 8.84-5.16 14-14 14S13 48.84 13 40s5.16-14 14-14h14" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><path d="M52 12l-3 8" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg><span>Derivative</span></a>
-<nav aria-label="Main navigation"><a href="#browser">Explore</a><a href="#spaces">Spaces</a><a href="#about">About</a></nav>
-<a class="nav-source" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.9/Derivative-0.1.0-preview.9-macos-arm64.dmg">Download for Mac <span aria-hidden="true">↓</span></a>
-</header>
-</div>
-<main id="main">
-<div class="opening">
-<section class="hero wrap">
-<p class="eyebrow"><span class="status-dot"></span> Native to Mac. Open to everyone.</p>
-<h1>A browser that<br>feels like <span>home.</span></h1>
-<p class="lede">A Space for every part of your day.<br>Your favorite places, a little closer.</p>
-<div class="hero-actions"><a class="button" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.9/Derivative-0.1.0-preview.9-macos-arm64.dmg">Download for Mac <span aria-hidden="true">↓</span></a><a class="secondary-link" href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer">Explore the source <span aria-hidden="true">↗</span></a></div>
-<p class="availability">Signed &amp; notarized preview · Apple Silicon · macOS 14+</p>
-</section>
-<section class="product-section wide" id="browser" aria-label="Explore Derivative">
+<div class="sky" aria-hidden="true"><span class="glow glow-a"></span><span class="glow glow-b"></span><span class="glow glow-c"></span></div>
 
-<div class="product-stage">
-<div class="stage-wordmark" aria-hidden="true">Derivative</div>
-<div class="presentation">
-<div id="panel-search" class="scene scene-search" role="tabpanel" aria-labelledby="tab-search"><img src="assets/browser-search-light.jpg" width="1764" height="1108" alt="The current Derivative interface in Sky, with its vertical sidebar and floating search showing the Open settings command." fetchpriority="high"></div>
-<div id="panel-appearance" class="scene scene-appearance" role="tabpanel" aria-labelledby="tab-appearance" hidden><img src="assets/browser-appearance-light.jpg" width="1056" height="992" alt="Derivative’s native Appearance settings, with Light selected and the Lilac, Mint, Peach, Sky, and Rose Space colors." loading="eager"></div>
+<header class="nav-wrap">
+<nav class="nav" aria-label="Main navigation">
+<a class="brand" href="#" aria-label="Derivative home"><img src="assets/icon.svg" width="30" height="30" alt=""><span>Derivative</span></a>
+<div class="nav-links"><a href="#spaces">Spaces</a><a href="#features">Features</a><a href="#new">What’s new</a><a href="#faq">FAQ</a></div>
+<a class="nav-cta" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.9/Derivative-0.1.0-preview.9-macos-arm64.dmg">Download <span aria-hidden="true">↓</span></a>
+</nav>
+</header>
+
+<main id="main">
+<section class="hero wrap">
+<a class="pill" href="#new"><span class="pill-dot"></span>Preview 9 · new icon, ⌘T commands, peek &amp; more <span aria-hidden="true">→</span></a>
+<h1>A calmer way<br>to <em>browse.</em></h1>
+<p class="lede">Derivative is an open source browser for Mac. A Space for every part of your day, favorites a click away, and one command bar for everything.</p>
+<div class="actions">
+<a class="button" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.9/Derivative-0.1.0-preview.9-macos-arm64.dmg">Download for Mac <span aria-hidden="true">↓</span></a>
+<a class="ghost" href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer">View the source <span aria-hidden="true">↗</span></a>
 </div>
-</div>
-<div class="presentation-caption"><span id="scene-caption" aria-live="polite">Search the web, find a tab, or run a command.</span><span>Actual app screenshots</span></div>
-<div class="presentation-nav"><div class="scene-tabs" role="tablist" aria-label="Browser preview"><button id="tab-search" type="button" role="tab" aria-selected="true" aria-controls="panel-search" tabindex="0" data-scene="search">Search</button><button id="tab-appearance" type="button" role="tab" aria-selected="false" aria-controls="panel-appearance" tabindex="-1" data-scene="appearance">Appearance</button></div><span class="preview-label">Explore the browser</span></div>
+<p class="fine">Free · Signed &amp; notarized preview · Apple Silicon · macOS 14+</p>
 </section>
+
+<section class="stage wrap" aria-label="A preview of the Derivative window">
+<div class="window theme-dark" id="window">
+<aside class="sidebar">
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="urlbar"><span>derivativebrowser.com</span></div>
+<div class="favorites" aria-hidden="true">
+<span class="fav" style="--c:#ff6b6b">M</span><span class="fav" style="--c:#4f8cff">C</span><span class="fav" style="--c:#1db954">S</span><span class="fav" style="--c:#f5b300">N</span>
+<span class="fav" style="--c:#7c5cff">F</span><span class="fav" style="--c:#ff4f9a">D</span><span class="fav" style="--c:#00b3a4">G</span><span class="fav" style="--c:#ff8a3d">Y</span>
 </div>
+<p class="sb-label">Pinned</p>
+<ul class="tabs">
+<li><span class="ico" style="--c:#4f8cff"></span>Design review</li>
+<li><span class="ico folder" aria-hidden="true">▸</span>Reading list</li>
+</ul>
+<div class="divider"><span>Today</span><span class="clear">Clear</span></div>
+<ul class="tabs">
+<li class="active"><span class="ico" style="--c:#c2569a"></span>Derivative — home</li>
+<li><span class="ico" style="--c:#ff4f4f"></span>Lo-fi beats <span class="speaker" aria-label="Playing audio">🔊</span></li>
+<li class="asleep"><span class="ico" style="--c:#00b3a4"></span>Docs <small>asleep</small></li>
+<li><span class="ico" style="--c:#f5b300"></span>Weekend recipes</li>
+</ul>
+<div class="download-card"><span class="dl-ring"></span><div><b>photo-set.zip</b><small>Downloading · 64%</small></div></div>
+<div class="spaces-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+</aside>
+<div class="page">
+<div class="page-hero"><img src="assets/icon.svg" width="64" height="64" alt=""><b>Good evening.</b><span>Your Personal Space</span></div>
+<div class="command" role="img" aria-label="The command bar suggesting Toggle dark mode">
+<div class="cmd-input"><span class="k">⌘T</span><span class="typed">dark mo</span><span class="caret"></span></div>
+<ul>
+<li class="sel"><span class="cmd-ico">◐</span>Toggle dark mode<kbd>Command</kbd></li>
+<li><span class="cmd-ico">↺</span>Reopen closed tab<kbd>⇧⌘T</kbd></li>
+<li><span class="cmd-ico">⌕</span>Search the web for “dark mo”</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="theme-bar">
+<div class="theme-dots" role="group" aria-label="Preview a Space theme" id="themes"></div>
+<button type="button" class="mode" id="mode" aria-pressed="true" aria-label="Dark mode"><span class="sun" aria-hidden="true">☀︎</span><span class="moon" aria-hidden="true">☾</span></button>
+</div>
+<p class="theme-name" aria-live="polite"><b id="theme-label">Lavender</b> · one of ten two-tone Space themes. Try them.</p>
+</section>
+
 <section class="spaces wrap" id="spaces">
-<div class="section-copy"><p class="eyebrow">A place for every part of life</p><h2>Change your Space.<br>Keep your flow.</h2><p>Give work, study, and your own time a place of their own. Each Space keeps its tabs and website sign-ins separate.</p><p class="color-invitation">Pick a color. Set the mood.</p><div class="swatches" role="group" aria-label="Preview a Space color"><button type="button" data-color="sky" style="--swatch:#85a9cf" aria-label="Sky" aria-pressed="true"></button><button type="button" data-color="lilac" style="--swatch:#aa8fcb" aria-label="Lilac" aria-pressed="false"></button><button type="button" data-color="mint" style="--swatch:#79b49e" aria-label="Mint" aria-pressed="false"></button><button type="button" data-color="peach" style="--swatch:#ce9e82" aria-label="Peach" aria-pressed="false"></button><button type="button" data-color="rose" style="--swatch:#c98fa9" aria-label="Rose" aria-pressed="false"></button></div><p class="color-name" aria-live="polite">Sky</p></div>
-<div class="space-preview" aria-label="Interactive Space color preview"><div class="space-stack"><div class="space-sheet back-sheet" aria-hidden="true"><span>◇</span> Work</div><div class="space-sheet middle-sheet" aria-hidden="true"><span>☼</span> Study</div><div class="space-sheet front-sheet"><div class="space-sheet-top"><span class="flower" aria-hidden="true">✿</span><span>Personal</span><span class="sheet-dots" aria-hidden="true">···</span></div><div class="space-sheet-body"><span class="mini-mark"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M41 12v28c0 8.84-5.16 14-14 14S13 48.84 13 40s5.16-14 14-14h14" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><path d="M52 12l-3 8" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span><span>A space of your own.</span></div><div class="space-sheet-bottom"><span class="small-dot"></span><span id="preview-color-name">Sky</span><span>Space color preview</span></div></div></div></div>
+<div class="copy">
+<p class="eyebrow">Spaces</p>
+<h2>One window.<br>Every part of your day.</h2>
+<p>Work, study, and your own time each get a Space with its own tabs, favorites, color, and website sign-ins. Switch Spaces and the whole window changes mood with you.</p>
+</div>
+<div class="space-cards" aria-hidden="true">
+<div class="space-card" style="--a:#3B82F6;--g:#06B6D4"><b>Work</b><span>12 tabs · Ocean</span></div>
+<div class="space-card" style="--a:#14B8A6;--g:#8B5CF6"><b>Study</b><span>7 tabs · Aurora</span></div>
+<div class="space-card" style="--a:#EC4899;--g:#8B5CF6"><b>Personal</b><span>5 tabs · Rose</span></div>
+</div>
 </section>
-<section class="essentials wrap" aria-label="Browser features"><div class="section-intro"><p class="eyebrow">The essentials</p><h2>Everything in its place.</h2></div><div class="feature-columns"><article><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 3v18M5.8 8h.4M5.8 12h.4M5.8 16h.4"/></svg></span><h3>A place for every tab</h3><p>Favorites up top. Pinned tabs and folders below. Your sidebar keeps the day in order.</p></article><article><span class="feature-icon keyboard-icon" aria-hidden="true">⌘ T</span><h3>A shortcut to anywhere</h3><p>Find tabs, search the web, and run commands from a single floating search field.</p></article><article><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M12 4v16"/></svg></span><h3>Two pages, one view</h3><p>Keep a reference next to your work with split view, inside the same window.</p></article></div></section>
-<section class="about" id="about"><div class="wrap about-inner"><div class="about-mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M41 12v28c0 8.84-5.16 14-14 14S13 48.84 13 40s5.16-14 14-14h14" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><path d="M52 12l-3 8" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></div><p class="eyebrow">Made for Mac. Made in the open.</p><h2>Feels like your Mac.<br>Works like the web.</h2><p>Derivative brings native SwiftUI and AppKit controls together with Chromium for the web. An open source project, shaped one detail at a time.</p><a class="secondary-link" href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer">Explore the source <span aria-hidden="true">↗</span></a></div></section>
-<section class="faq wrap" id="faq"><h2>A few things to know.</h2><div><details><summary>How do I try Derivative?</summary><p>Download the macOS preview for Apple Silicon, open the DMG, and drag Derivative to Applications. Requires macOS 14 or later.</p><p>This preview is Developer ID signed and notarized by Apple. The installer includes a clear drag-to-Applications layout. macOS may still show its normal downloaded-app confirmation. See the <a href="https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.9" target="_blank" rel="noreferrer">release notes and installation guidance ↗</a> for details, a ZIP alternative, and checksums.</p><p>Prefer to compile it yourself? <a href="https://github.com/lamdiv/derivative#build-from-source" target="_blank" rel="noreferrer">Build from source ↗</a></p></details><details><summary>What’s still in progress?</summary><p>Derivative is early. Bookmarks, history, and password CSVs can be imported in Settings, with passwords kept separate for each Space. Automatic password save prompts across websites still need broader testing. In-app updates are available through Derivative → Check for Updates, with automatic update preferences in Settings. Users on preview.5 or earlier must install preview.9 once manually. Extensions, sync, and private browsing are not implemented yet. H.264/AAC, MP4 streaming, and DRM are not enabled, so some videos and YouTube livestreams will not play. Some website sign-ins still need further testing.</p></details><details><summary>What is saved between sessions?</summary><p>Tabs and organization restore after restarting. Website sign-ins persist within each Space. Unsaved forms, split arrangements, and download history last for the current app session.</p></details></div></section>
-<section class="get-section wrap"><p class="eyebrow">Built in the open.</p><h2>Make yourself at home.</h2><a class="button" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.9/Derivative-0.1.0-preview.9-macos-arm64.dmg">Download for Mac <span aria-hidden="true">↓</span></a><p class="availability">0.1.0-preview.9 · Signed &amp; notarized<br>Apple Silicon · macOS 14+<br><a href="https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.9" target="_blank" rel="noreferrer">Release notes &amp; installation guidance ↗</a></p></section>
+
+<section class="features wrap" id="features">
+<div class="section-head"><p class="eyebrow">The essentials</p><h2>Everything in its place.</h2></div>
+<div class="bento">
+<article class="tile big"><span class="badge">⌘T</span><h3>One bar for everything</h3><p>Search the web, jump to any tab, or run a command: new Space, toggle dark mode, copy the link, reopen a tab, find, pin, and more.</p></article>
+<article class="tile"><span class="badge">★</span><h3>Favorites, Arc style</h3><p>Solid tiles at the top of the sidebar, tinted with your Space color.</p></article>
+<article class="tile"><span class="badge">◫</span><h3>Peek</h3><p>Links from other apps, or ⇧-clicked, open in a card over your page. Keep it as a tab or press Esc.</p></article>
+<article class="tile"><span class="badge">⌘F</span><h3>Find in page</h3><p>Native find, right where you’re reading.</p></article>
+<article class="tile"><span class="badge">☾</span><h3>Calm dark mode</h3><p>Near-neutral charcoal that lets your Space color glow, not shout.</p></article>
+<article class="tile"><span class="badge">♪</span><h3>Audio, under control</h3><p>A speaker shows which tab is playing. Click it to mute.</p></article>
+<article class="tile"><span class="badge">z</span><h3>Tab sleep</h3><p>Tabs you haven’t touched in a while go to sleep and free up memory.</p></article>
+<article class="tile"><span class="badge">⊘</span><h3>Popup blocker</h3><p>Unwanted popups stay out, and permission prompts only show on the tab you’re looking at.</p></article>
+<article class="tile"><span class="badge">⇣</span><h3>Quiet downloads</h3><p>Hover to open the list. A small card shows progress, then fades away.</p></article>
+<article class="tile"><span class="badge">◷</span><h3>Auto-archive</h3><p>Old Today tabs tidy themselves into an archive you can search and restore.</p></article>
+<article class="tile"><span class="badge">▥</span><h3>Split view</h3><p>Two pages side by side in one window.</p></article>
+<article class="tile"><span class="badge">↺</span><h3>Pick up where you left off</h3><p>Tabs, splits, and recently closed tabs come back after a restart.</p></article>
+</div>
+</section>
+
+<section class="native wrap">
+<img class="native-icon" src="assets/icon.svg" width="140" height="140" alt="The Derivative app icon">
+<div>
+<p class="eyebrow">Made for Mac, built in the open</p>
+<h2>Feels like your Mac.<br>Works like the web.</h2>
+<p>Native SwiftUI and AppKit controls on top of Chromium. Import bookmarks, history, and passwords from other browsers, keep passwords separate for each Space, and get updates right inside the app.</p>
+<a class="ghost" href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer">Explore the source <span aria-hidden="true">↗</span></a>
+</div>
+</section>
+
+<section class="new wrap" id="new">
+<div class="section-head"><p class="eyebrow">What’s new</p><h2>Preview 9</h2></div>
+<ul class="changes">
+<li><b>A new icon.</b> A flat d′ with a soft lilac blend on a deep violet tile.</li>
+<li><b>⌘T commands, peek, and auto-archive.</b> Run actions, preview links, and let old tabs tidy themselves.</li>
+<li><b>Find in page, tab sleep, and a popup blocker.</b></li>
+<li><b>Richer two-tone themes,</b> a Vivid color option, and a calmer dark mode.</li>
+<li><b>Arc-style favorites,</b> hover downloads, audio indicators, and session restore.</li>
+</ul>
+<a class="ghost" href="https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.9" target="_blank" rel="noreferrer">Full release notes <span aria-hidden="true">↗</span></a>
+</section>
+
+<section class="faq wrap" id="faq">
+<h2>A few things to know.</h2>
+<div>
+<details><summary>How do I install it?</summary><p>Download the DMG, open it, and drag Derivative to Applications. It needs an Apple Silicon Mac with macOS 14 or later. The app is Developer ID signed and notarized by Apple, so macOS only shows its normal downloaded-app confirmation. The <a href="https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.9" target="_blank" rel="noreferrer">release page ↗</a> has a ZIP alternative and checksums, or you can <a href="https://github.com/lamdiv/derivative#build-from-source" target="_blank" rel="noreferrer">build from source ↗</a>.</p></details>
+<details><summary>How do updates work?</summary><p>Choose Derivative → Check for Updates, or turn on automatic updates in Settings. If you’re on preview.5 or earlier, install the latest version once by hand.</p></details>
+<details><summary>What’s still missing?</summary><p>Derivative is early. H.264/AAC, MP4 streaming, and DRM aren’t enabled yet, so some videos and YouTube livestreams won’t play. Extensions, sync, and private browsing aren’t built yet, and some website sign-ins still need testing.</p></details>
+<details><summary>Can I bring my stuff from another browser?</summary><p>Yes. Import bookmarks, history, and password CSV files in Settings. Passwords are kept separate for each Space.</p></details>
+</div>
+</section>
+
+<section class="cta wrap">
+<img src="assets/icon.svg" width="96" height="96" alt="">
+<h2>Make yourself at home.</h2>
+<a class="button" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.9/Derivative-0.1.0-preview.9-macos-arm64.dmg">Download for Mac <span aria-hidden="true">↓</span></a>
+<p class="fine">0.1.0-preview.9 · Apple Silicon · macOS 14+</p>
+</section>
 </main>
-<footer class="wrap"><a class="brand" href="#"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M41 12v28c0 8.84-5.16 14-14 14S13 48.84 13 40s5.16-14 14-14h14" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><path d="M52 12l-3 8" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg><span>Derivative</span></a><span>By A Browser Guy</span><div><a href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://github.com/lamdiv/derivative/issues" target="_blank" rel="noreferrer">Feedback ↗</a></div><small>© <span id="year">2026</span></small></footer>
+
+<footer class="footer wrap">
+<a class="brand" href="#"><img src="assets/icon.svg" width="24" height="24" alt=""><span>Derivative</span></a>
+<span class="muted">By A Browser Guy</span>
+<div class="foot-links"><a href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://github.com/lamdiv/derivative/issues" target="_blank" rel="noreferrer">Feedback ↗</a></div>
+<small class="muted">© <span id="year">2026</span></small>
+</footer>
 <script src="client.js" type="module"></script>
 </body></html>
