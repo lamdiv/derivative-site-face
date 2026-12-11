@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Derivative</title>
         <item>
-            <title>0.1.0-preview.8</title>
-            <pubDate>Tue, 08 Dec 2026 15:13:37 -0500</pubDate>
+            <title>0.1.0-preview.9</title>
+            <pubDate>Fri, 11 Dec 2026 11:43:37 -0500</pubDate>
             <link>https://derivativebrowser.com</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.8</sparkle:fullReleaseNotesLink>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.1.0-preview.8</sparkle:shortVersionString>
+            <sparkle:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.9</sparkle:fullReleaseNotesLink>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-preview.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.8/Derivative-0.1.0-preview.8-macos-arm64.dmg" length="165552997" type="application/octet-stream" sparkle:edSignature="PHTgmWcjDq7AySlonz5ogCMjzXJ5H+vn78GQMGsB+64UqgKhOpzexDsh65qelOyTTKF2/oAn6E1hwas2W5oiDQ=="></enclosure>
+            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.9/Derivative-0.1.0-preview.9-macos-arm64.dmg" length="167008245" type="application/octet-stream" sparkle:edSignature="e/HmSfKL5tVeFeo3Z2NCRwuUAuW9U21IF9KrQzmEtIvDQHRNJhNvUp0XR+RjJXeJZjYID0mwlpS9G/UodcavDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: o6jclNf2n5feEJc496X9nUvT8zlPbNzcjaK1s0UzpzhSqSQyXZE0dD1m+Vuc/JTtF9kyuy8ZR8Iejoe99nKmCw==
+edSignature: wu1JmihS43p4NNMGPbYxxd6paaukAZRPTLB5fTXazBUv7o0WoO5N6lmzJTxpwmwibDBcYGGR3lm9kz2Nxxl6Ag==
 length: 1373
 -->
