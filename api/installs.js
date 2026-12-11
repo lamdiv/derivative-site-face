@@ -14,6 +14,8 @@ function authorized(request) {
 }
 
 export async function GET(request) {
+  const missing = [!redisConfig() && 'the Redis database', !process.env.STATS_PASSWORD && 'STATS_PASSWORD'].filter(Boolean);
+  if (missing.length) return new Response(`Not set up yet. Missing: ${missing.join(' and ')}. Connect it in Vercel, then redeploy.`, { status: 503, headers: { 'Cache-Control': 'no-store' } });
   if (!authorized(request)) {
     return new Response('Sign in to see install stats.', { status: 401, headers: { 'WWW-Authenticate': 'Basic realm="Derivative installs"', 'Cache-Control': 'no-store' } });
   }
