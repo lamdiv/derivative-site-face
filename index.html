@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#130f1f">
+<meta name="theme-color" content="#0d0b16">
 <meta name="description" content="Derivative is a small, open source browser for Mac. Spaces for each part of your day, favorites at the top, and one bar for search and commands.">
 <title>Derivative: your tabs, minus the chaos</title>
 <link rel="canonical" href="https://derivativebrowser.com/">
@@ -28,113 +28,290 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
-<header class="top wrap">
-<a class="brand" href="#" aria-label="Derivative home"><img src="assets/icon.svg" width="28" height="28" alt=""><span>Derivative</span></a>
-<nav aria-label="Main"><a href="#spaces">Spaces</a><a href="#commands">Commands</a><a href="#new">What’s new</a><a href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer">GitHub</a></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.7 2.8 6.9 7.5 7.5-4.7.6-6.9 2.8-7.5 7.5-.6-4.7-2.8-6.9-7.5-7.5 4.7-.6 6.9-2.8 7.5-7.5Z" fill="currentColor"/><path d="M19 15.5c.25 1.9 1.1 2.75 3 3-1.9.25-2.75 1.1-3 3-.25-1.9-1.1-2.75-3-3 1.9-.25 2.75-1.1 3-3Z" fill="currentColor" opacity=".7"/></symbol>
+<symbol id="i-case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5C5.8 4.3 9 4.4 12 6.5c3-2.1 6.2-2.2 9-1v13c-2.8-1.2-6-1.1-9 1-3-2.1-6.2-2.2-9-1v-13ZM12 6.5v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+<symbol id="i-cmd" viewBox="0 0 24 24"><path d="M9 9V6.5A2.5 2.5 0 1 0 6.5 9H9Zm0 0h6m-6 0v6m6-6V6.5A2.5 2.5 0 1 1 17.5 9H15Zm0 0v6m0 0h-6m6 0v2.5a2.5 2.5 0 1 0 2.5-2.5H15Zm-6 0v2.5A2.5 2.5 0 1 1 6.5 15H9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+<symbol id="i-tab" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+<symbol id="i-redo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h3.6l2 2.2h7.4A2.5 2.5 0 0 1 21 9.7v7.8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-10Z" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 7.5v8m-3.5-3.5L12 15.5l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10m4 0h2M4 17h4m4 0h8M14 4.5v5M8 14.5v5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9ZM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></symbol>
+<symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 4.9.4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></symbol>
+</defs>
+</svg>
+
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="top" id="top">
+<div class="top-in">
+<a class="brand" href="#" aria-label="Derivative home"><img src="assets/icon.svg" width="26" height="26" alt=""><span>Derivative</span></a>
+<nav aria-label="Main"><a href="#spaces">Spaces</a><a href="#command">Command bar</a><a href="#themes">Themes</a><a href="#new">What’s new</a></nav>
+<a class="top-cta" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.12/Derivative-0.1.0-preview.12-macos-arm64.dmg"><svg width="13" height="13"><use href="#i-apple"/></svg>Download</a>
+</div>
 </header>
 
 <main id="main">
-<section class="hero wrap">
-<svg class="intro" viewBox="0 0 1024 1024" role="img" aria-label="Derivative">
-<defs>
-<linearGradient id="dm" gradientUnits="userSpaceOnUse" x1="560" y1="220" x2="330" y2="800"><stop stop-color="#fff"/><stop offset="1" stop-color="#EADFFF"/></linearGradient>
-<linearGradient id="df" gradientUnits="userSpaceOnUse" x1="445" y1="445" x2="620" y2="560"><stop stop-color="#FFFAFD"/><stop offset="1" stop-color="#FFC8E2"/></linearGradient>
-</defs>
-<g class="mark" transform="translate(512 512) scale(0.9) translate(-495 -508)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path class="stem" d="M620 220V620A175 175 0 1 1 445 445" stroke="url(#dm)" stroke-width="104" pathLength="1"/>
-<path class="fold" d="M445 445C530 445 588 488 616 546" stroke="url(#df)" stroke-width="104" pathLength="1"/>
-<path class="prime" d="M748 228L718 322" stroke="url(#dm)" stroke-width="64.48" pathLength="1"/>
-</g>
-</svg>
-<h1>A browser that keeps your day in order.</h1>
-<div class="hero-side">
-<p>Derivative is a small, open source browser for Mac. Each part of your life gets its own Space, your favorite sites sit at the top, and one bar handles search, tabs and commands.</p>
-<div class="actions">
-<a class="button" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.12/Derivative-0.1.0-preview.12-macos-arm64.dmg">Download for Mac</a>
-<span class="note">Free · Apple Silicon, macOS 14+</span>
+
+<!-- HERO -->
+<section class="hero">
+<a class="pill rise" href="#new" style="--d:0"><span class="pill-dot"></span>Preview 12 is out <span class="pill-sep"></span><span class="pill-more">See what’s new →</span></a>
+<h1 class="rise" style="--d:1">Your tabs,<br><span class="shine">minus the chaos.</span></h1>
+<p class="lede rise" style="--d:2">A calm, private browser for Mac. Every part of your day gets its own Space, your favorite sites stay within reach, and the clutter tidies itself away.</p>
+<div class="cta rise" style="--d:3">
+<a class="button" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.12/Derivative-0.1.0-preview.12-macos-arm64.dmg"><svg width="17" height="17"><use href="#i-apple"/></svg>Download for Mac</a>
+<a class="button ghost" href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer"><svg width="17" height="17"><use href="#i-gh"/></svg>Star on GitHub</a>
+</div>
+<p class="fine rise" style="--d:4">Free and open source · Apple Silicon · macOS 14 or later</p>
+
+<div class="stage" id="spaces">
+<div class="stage-glow" aria-hidden="true"></div>
+<div class="tilt">
+<p class="sr-only">An illustration of Derivative’s window, switching between the Personal, Work and Study Spaces. Each Space has its own color, favorites and tabs.</p>
+<div class="win" data-space="personal" aria-hidden="true">
+<aside class="sb">
+<div class="sb-top"><span class="lights"><i></i><i></i><i></i></span><span class="sb-tools"><b class="ic-side"></b><b class="ic-arrow">←</b><b class="ic-arrow">→</b><b class="ic-arrow">↻</b></span></div>
+<div class="url"><svg><use href="#i-search"/></svg><span class="url-text">fieldnotes.com</span></div>
+<div class="sb-label">Favorites <span>+</span></div>
+<div class="favs"></div>
+<div class="sb-slide">
+<div class="space-name"><svg class="space-ic"><use href="#i-spark"/></svg><span>Personal</span><em>···</em></div>
+<div class="sb-label">Pinned</div>
+<div class="pinned"></div>
+<div class="sb-rule"></div>
+<div class="sb-label">Today <span>Clear</span></div>
+<div class="today"></div>
+<div class="newtab"><svg><use href="#i-plus"/></svg>New tab</div>
+</div>
+<div class="sb-bottom"><svg><use href="#i-down"/></svg><span class="sp-icons"><button type="button" tabindex="-1" data-go="personal" aria-label="Personal Space"><svg><use href="#i-spark"/></svg></button><button type="button" tabindex="-1" data-go="work" aria-label="Work Space"><svg><use href="#i-case"/></svg></button><button type="button" tabindex="-1" data-go="study" aria-label="Study Space"><svg><use href="#i-book"/></svg></button></span><svg><use href="#i-sliders"/></svg></div>
+</aside>
+<div class="pane">
+<article class="pg pg-personal on">
+<div class="pg-nav"><b class="serif">Field Notes</b><span>Essays</span><span>Places</span><span>About</span></div>
+<div class="essay">
+<p class="kick">Essay · 6 min read</p>
+<p class="essay-h serif">The case for slow mornings</p>
+<p class="by">By June Okafor · December 9</p>
+<div class="essay-img"></div>
+<p class="essay-p">There is a particular kind of quiet that only exists before nine. The kettle ticks. The street hasn’t decided what kind of day it is yet. Nobody needs anything from you.</p>
+</div>
+</article>
+<article class="pg pg-work">
+<div class="pg-nav"><b>▦ Planner</b><span>Board</span><span>Timeline</span><span class="avatars"><i></i><i></i><i></i></span></div>
+<div class="board-h"><p class="board-t">Q1 roadmap</p><p class="board-s">12 tasks · 3 this week</p></div>
+<div class="board">
+<div class="col"><p class="col-h"><i style="background:#f59e0b"></i>Now</p><div class="card"><b>Pricing page copy</b><span class="tag t1">Launch</span></div><div class="card"><b>Onboarding emails</b><span class="tag t2">Growth</span><span class="bar"><i style="width:60%"></i></span></div><div class="card"><b>Fix sign-in on Safari</b><span class="tag t3">Bug</span></div></div>
+<div class="col"><p class="col-h"><i style="background:#3b82f6"></i>Next</p><div class="card"><b>Customer interviews</b><span class="tag t2">Research</span></div><div class="card"><b>Annual plan</b><span class="tag t1">Launch</span></div></div>
+<div class="col"><p class="col-h"><i style="background:#94a3b8"></i>Later</p><div class="card"><b>Team offsite</b><span class="tag t4">People</span></div><div class="card ghost-card">+ Add task</div></div>
+</div>
+</article>
+<article class="pg pg-study">
+<div class="pg-nav"><b>◐ Atlas</b><span>Courses</span><span>Library</span><span>Notes</span></div>
+<div class="study">
+<div class="toc"><p>Contents</p><span>1 · Attention</span><span class="cur">2 · How memory works</span><span>3 · Sleep</span><span>4 · Practice</span></div>
+<div class="study-body">
+<p class="kick k2">Chapter 2</p>
+<p class="study-h">How memory works</p>
+<p class="study-p">Memories aren’t stored like files. Each time you recall something, you rebuild it, <mark>which is why testing yourself beats rereading</mark>. Spacing those tests out over days makes them stick.</p>
+<div class="study-fig"><i style="height:30%"></i><i style="height:55%"></i><i style="height:42%"></i><i style="height:74%"></i><i style="height:66%"></i><i style="height:90%"></i></div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+<div class="switcher" role="tablist" aria-label="Spaces">
+<button type="button" role="tab" data-go="personal" aria-selected="true"><svg><use href="#i-spark"/></svg>Personal<i></i></button>
+<button type="button" role="tab" data-go="work" aria-selected="false"><svg><use href="#i-case"/></svg>Work<i></i></button>
+<button type="button" role="tab" data-go="study" aria-selected="false"><svg><use href="#i-book"/></svg>Study<i></i></button>
 </div>
 </div>
 </section>
 
-<figure class="shot wrap">
-<img src="assets/shot-window.jpg" width="1405" height="840" alt="Derivative in the Lavender theme: a sidebar with favorites, pinned tabs, a folder and today’s tabs, next to an essay page." fetchpriority="high">
-</figure>
-
-<section class="chapter wrap" id="spaces">
-<p class="num">01</p>
-<div class="text">
-<h2>A Space for each part of the day.</h2>
-<p>Work, study and home each keep their own tabs, favorites, color and website sign-ins. Pin what you come back to, file the rest in folders, and let today’s tabs come and go.</p>
-<p class="aside">Ten two-tone themes, in light or a calm dark mode.</p>
-</div>
-<div class="pair">
-<img src="assets/shot-sidebar-light.jpg" width="297" height="838" alt="The sidebar in Lavender, light mode." loading="lazy">
-<img src="assets/shot-sidebar-dark.jpg" width="297" height="838" alt="The same sidebar in Rose, dark mode." loading="lazy">
-</div>
+<!-- PROMISES -->
+<section class="promises wrap reveal" aria-label="What Derivative is">
+<div><b>No account</b><span>Download it and go.</span></div>
+<div><b>No AI</b><span>Just the web, nothing in the way.</span></div>
+<div><b>No ads</b><span>Nothing to sell you.</span></div>
+<div><b>Open source</b><span>Every line on GitHub.</span></div>
 </section>
 
-<section class="chapter wrap" id="commands">
-<p class="num">02</p>
-<div class="text">
-<h2>Press ⌘T and type what you want.</h2>
-<p>Search the web, jump to an open or archived tab, or run a command: new Space, dark mode, copy the link, reopen a closed tab, pin, find in page.</p>
-</div>
-<img class="command" src="assets/shot-command.jpg" width="760" height="264" alt="The ⌘T bar with “dark” typed, suggesting the Toggle dark mode command." loading="lazy">
-</section>
-
-<section class="chapter list-chapter wrap">
-<p class="num">03</p>
-<div class="text">
-<h2>The small things, handled.</h2>
-</div>
-<dl class="facts">
-<div><dt>Peek</dt><dd>Links from other apps, or ⇧-clicked, open in a card over your page. Keep it as a tab or press Esc.</dd></div>
-<div><dt>Find in page</dt><dd>⌘F, right where you’re reading.</dd></div>
-<div><dt>Tab sleep</dt><dd>Tabs you haven’t touched in a while stop using memory.</dd></div>
-<div><dt>Auto-archive</dt><dd>Old Today tabs move to an archive you can search and restore.</dd></div>
-<div><dt>Popups and prompts</dt><dd>Popups are blocked, and permission prompts only show on the tab you’re looking at.</dd></div>
-<div><dt>Audio</dt><dd>See which tab is playing and mute it from the sidebar.</dd></div>
-<div><dt>Downloads</dt><dd>Hover to open the list. A small card shows progress, then gets out of the way.</dd></div>
-<div><dt>Split view</dt><dd>Two pages side by side in one window.</dd></div>
-<div><dt>Private</dt><dd>⇧⌘N opens a Private Space that forgets everything when you close it.</dd></div>
-<div><dt>Restore</dt><dd>Tabs, splits and recently closed tabs come back after a restart.</dd></div>
-<div><dt>Import</dt><dd>Bring bookmarks, history and passwords from other browsers.</dd></div>
-</dl>
-</section>
-
-<section class="new wrap" id="new">
-<div class="new-head">
-<h2>What’s new</h2>
-<p class="note">December 12, 2026</p>
-</div>
-<ul>
-<li>An Update button in the sidebar whenever a new version is out. One click and you’re current.</li>
-<li>Private tabs that forget everything when you close them. Press ⇧⌘N.</li>
-<li>Shift-click any link to peek at it without leaving your page.</li>
-<li>Hover a link to see where it goes before you click.</li>
-<li>Camera, mic and location choices are remembered, and easy to change.</li>
-<li>Bring your bookmarks from Brave, Chrome or Arc in a couple of clicks.</li>
-<li>A fresh welcome, a cleaner Settings window and sharper site icons.</li>
+<!-- SPACES STORY -->
+<section class="story wrap">
+<div class="story-text reveal">
+<p class="eyebrow">Spaces</p>
+<h2>One window.<br>Every part of your day.</h2>
+<p>Work, study and home each keep their own tabs, favorites, color and website sign-ins. Swipe between them and the rest of your life stays out of sight until you need it.</p>
+<ul class="ticks">
+<li><svg><use href="#i-check"/></svg>Separate sign-ins, so work Gmail never meets personal Gmail</li>
+<li><svg><use href="#i-check"/></svg>Up to 12 favorites per Space, one click away</li>
+<li><svg><use href="#i-check"/></svg>Pin what you return to, file the rest in folders</li>
 </ul>
-<p class="limits">Still missing: MP4/H.264 and DRM video, extensions and sync. It’s early days, so expect rough edges and <a href="https://github.com/lamdiv/derivative/issues" target="_blank" rel="noreferrer">tell us what breaks</a>.</p>
-<p><a class="link" href="https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.12" target="_blank" rel="noreferrer">Release notes, ZIP and checksums →</a></p>
+</div>
+<div class="today-demo reveal" aria-hidden="true">
+<div class="td-card">
+<p class="td-h">Today <span>Clear</span></p>
+<div class="td-tab"><i style="background:#c2410c">F</i>Slow mornings — Field Notes</div>
+<div class="td-tab"><i style="background:#6d28d9">♪</i>Lo-fi for focus — Tide</div>
+<div class="td-tab"><i style="background:#4d7c0f">P</i>Weeknight miso soup — Pantry</div>
+<div class="td-tab old"><i style="background:#0369a1">N</i>Flights to Lisbon — Nimbus</div>
+<div class="td-tab old"><i style="background:#be185d">R</i>Recipe: shakshuka — Pantry</div>
+</div>
+<div class="td-archive"><svg><use href="#i-clock"/></svg><span><b>Archived overnight</b>Tabs you leave alone tidy themselves away. Search and restore them any time.</span></div>
+</div>
 </section>
 
-<section class="end wrap">
-<img src="assets/icon.svg" width="72" height="72" alt="">
-<div>
-<h2>Try it for a day.</h2>
-<p>Open the DMG and drag Derivative to Applications. Updates arrive inside the app.</p>
+<!-- COMMAND BAR -->
+<section class="command wrap" id="command">
+<div class="center reveal">
+<p class="eyebrow">Command bar</p>
+<h2>Press <kbd>⌘</kbd><kbd>T</kbd> and type what you want.</h2>
+<p class="sub">Search the web, jump to any open or archived tab, or run a command. One bar, no menus to dig through.</p>
 </div>
-<a class="button" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.12/Derivative-0.1.0-preview.12-macos-arm64.dmg">Download for Mac</a>
+<div class="palette-wrap reveal">
+<div class="palette" aria-live="off" aria-hidden="true">
+<div class="pal-in"><svg><use href="#i-search"/></svg><span class="pal-q"></span><span class="caret"></span><kbd class="esc">esc</kbd></div>
+<div class="pal-res"></div>
+<div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> Select</span><span><kbd>↵</kbd> Open</span></div>
+</div>
+<div class="chips" role="group" aria-label="Try a few commands">
+<button type="button" data-q="0">dark</button><button type="button" data-q="1">slow</button><button type="button" data-q="2">new space</button><button type="button" data-q="3">reopen</button>
+</div>
+</div>
+</section>
+
+<!-- BENTO -->
+<section class="bento wrap" aria-label="Features">
+<div class="cell peek reveal">
+<div class="demo peek-demo" aria-hidden="true">
+<div class="pd-page"><i></i><i></i><i class="s"></i><i></i><i class="s"></i></div>
+<div class="pd-card"><div class="pd-bar"><b>E</b><span>Example Domain<small>example.com</small></span><em>Open in Personal</em></div><div class="pd-body"><i></i><i></i><i class="s"></i><i></i></div></div>
+</div>
+<h3>Peek</h3>
+<p>Links from Mail, Slack or a ⇧-click open in a card over your page. Keep it as a tab, or press Esc and it’s gone.</p>
+</div>
+<div class="cell split reveal">
+<div class="demo split-demo" aria-hidden="true">
+<div class="sd-l"><i></i><i></i><i class="s"></i><i></i></div><div class="sd-h"></div><div class="sd-r"><i></i><i class="s"></i><i></i><i></i></div>
+</div>
+<h3>Split view</h3>
+<p>Drag one tab onto another to read two pages side by side, then drag the divider to taste.</p>
+</div>
+<div class="cell private reveal">
+<div class="demo private-demo" aria-hidden="true"><div class="pv-ring"><svg viewBox="0 0 24 24"><path d="M4 11c2.5-3.5 5-5 8-5s5.5 1.5 8 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="14.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="14.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.6 14.2c.9-.6 1.9-.6 2.8 0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><p class="keys"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>N</kbd></p></div>
+<h3>Private Space</h3>
+<p>A Space that forgets everything, history, cookies and all, the moment you close it.</p>
+</div>
+<div class="cell sleep reveal">
+<div class="demo sleep-demo" aria-hidden="true">
+<div class="sl-row"><i></i><span></span><b>Active</b></div>
+<div class="sl-row z"><i></i><span></span><b>Asleep</b></div>
+<div class="sl-row z"><i></i><span></span><b>Asleep</b></div>
+<div class="sl-meter"><span>Memory</span><i></i></div>
+</div>
+<h3>Tab sleep</h3>
+<p>Tabs you haven’t touched in a while stop using memory, then wake the moment you click.</p>
+</div>
+<div class="cell update reveal">
+<div class="demo update-demo" aria-hidden="true"><div class="up-card"><i><svg><use href="#i-down"/></svg></i><span><b>Update available</b>Derivative 0.1.0 (12)</span><em>›</em></div></div>
+<h3>Updates in one click</h3>
+<p>A quiet Update button appears in the sidebar when a new version is out. Signed and notarized by Apple.</p>
+</div>
+</section>
+
+<section class="facts wrap reveal" aria-label="More details">
+<div><b>Find in page</b><span>⌘F, right where you’re reading.</span></div>
+<div><b>Popups blocked</b><span>Prompts only show on the tab you’re looking at.</span></div>
+<div><b>Audio</b><span>See which tab is playing, mute it from the sidebar.</span></div>
+<div><b>Link preview</b><span>Hover a link to see where it goes first.</span></div>
+<div><b>Downloads</b><span>A small card shows progress, then gets out of the way.</span></div>
+<div><b>Restore</b><span>Tabs and splits come back after a restart.</span></div>
+<div><b>Import</b><span>Bookmarks, history and passwords from Chrome, Brave or Arc.</span></div>
+<div><b>Permissions</b><span>Camera, mic and location choices, remembered.</span></div>
+</section>
+
+<!-- THEMES -->
+<section class="themes wrap" id="themes">
+<div class="themes-text reveal">
+<p class="eyebrow">Themes</p>
+<h2>Ten colors.<br>Light or soft dark.</h2>
+<p>Give every Space its own color, so you always know where you are at a glance. Go on, pick one. This page will follow.</p>
+<div class="swatches" role="radiogroup" aria-label="Theme color"></div>
+<div class="mode" role="group" aria-label="Appearance"><button type="button" data-mode="light">Light</button><button type="button" data-mode="dark" aria-pressed="true">Dark</button></div>
+</div>
+<div class="tpreview reveal" aria-hidden="true">
+<div class="tp-win">
+<div class="tp-sb">
+<p class="tp-lights"><i></i><i></i><i></i></p>
+<div class="tp-favs"><i></i><i></i><i></i></div>
+<p class="tp-space"><svg><use href="#i-spark"/></svg><span class="tp-name">Lavender</span></p>
+<p class="tp-lab">Today</p>
+<div class="tp-tab on"></div><div class="tp-tab"></div><div class="tp-tab"></div>
+</div>
+<div class="tp-main">
+<img src="assets/icon.svg" width="54" height="54" alt="">
+<p>New tab</p>
+<div class="tp-search"><svg><use href="#i-search"/></svg>Search or enter URL</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MADE BY -->
+<section class="maker wrap reveal">
+<div class="maker-in">
+<p class="eyebrow">Made in the open</p>
+<h2>Built by one person.<br>For people who like their Mac.</h2>
+<p>Derivative is an independent browser made by a single developer, out in the open on GitHub. The interface is native SwiftUI and AppKit, with Liquid Glass on macOS 26. Websites run on Chromium, so the web just works.</p>
+<div class="maker-row">
+<a class="button ghost" href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer"><svg width="17" height="17"><use href="#i-gh"/></svg>Read the code</a>
+<a class="link" href="https://github.com/lamdiv/derivative/issues" target="_blank" rel="noreferrer">Suggest a feature →</a>
+</div>
+</div>
+</section>
+
+<!-- WHAT'S NEW -->
+<section class="new wrap" id="new">
+<div class="new-head reveal">
+<p class="eyebrow">What’s new</p>
+<h2>Preview 12</h2>
+<p class="date">December 12, 2026</p>
+</div>
+<ol class="log reveal">
+<li><b>One-click updates.</b> An Update button in the sidebar whenever a new version is out.</li>
+<li><b>Private tabs.</b> Press ⇧⌘N for a Space that forgets everything when you close it.</li>
+<li><b>Peek with a click.</b> Shift-click any link to look at it without leaving your page.</li>
+<li><b>Link preview.</b> Hover a link to see where it goes before you click.</li>
+<li><b>Remembered permissions.</b> Camera, mic and location choices stick, and are easy to change.</li>
+<li><b>Easy import.</b> Bring your bookmarks from Brave, Chrome or Arc in a couple of clicks.</li>
+<li><b>Polish.</b> A fresh welcome, a cleaner Settings window and sharper site icons.</li>
+</ol>
+<p class="limits reveal">Still missing: MP4/H.264 and DRM video, extensions and sync. It’s early days, so expect rough edges and <a href="https://github.com/lamdiv/derivative/issues" target="_blank" rel="noreferrer">tell me what breaks</a>. <a class="link" href="https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.12" target="_blank" rel="noreferrer">Release notes, ZIP and checksums →</a></p>
+</section>
+
+<!-- END -->
+<section class="end reveal">
+<div class="end-mark"><img src="assets/icon.svg" width="112" height="112" alt=""></div>
+<h2>Give it a day.</h2>
+<p>Open the DMG and drag Derivative to Applications. Updates arrive inside the app.</p>
+<div class="cta">
+<a class="button" href="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.12/Derivative-0.1.0-preview.12-macos-arm64.dmg"><svg width="17" height="17"><use href="#i-apple"/></svg>Download for Mac</a>
+</div>
+<p class="fine">Free · Apple Silicon · macOS 14 or later</p>
 </section>
 </main>
 
 <footer class="foot wrap">
-<span>Derivative · open source, built in the open by A Browser Guy</span>
-<span><a href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://github.com/lamdiv/derivative#build-from-source" target="_blank" rel="noreferrer">Build from source</a> · © <span id="year">2026</span></span>
+<span class="foot-brand"><img src="assets/icon.svg" width="20" height="20" alt="">Derivative · made in the open by A Browser Guy</span>
+<span><a href="https://github.com/lamdiv/derivative" target="_blank" rel="noreferrer">GitHub</a><a href="https://github.com/lamdiv/derivative#build-from-source" target="_blank" rel="noreferrer">Build from source</a><a href="https://github.com/lamdiv/derivative/releases" target="_blank" rel="noreferrer">All releases</a><span>© <span id="year">2026</span></span></span>
 </footer>
 <script src="client.js" type="module"></script>
 </body></html>
