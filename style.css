@@ -440,3 +440,6 @@ h2 kbd { font-size: .62em; vertical-align: .14em; border-radius: .28em }
 @media (max-width: 560px) { .bloom { height: 760px } }
 .hero .fine { color: var(--soft); padding: 6px 14px; border-radius: 999px; background: rgba(13, 11, 22, .72); border: 1px solid rgba(255, 255, 255, .08); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); text-shadow: none }
 .hero .button.ghost { background: rgba(20, 17, 32, .7) }
+.hero .pill { background: rgba(13, 11, 22, .78); border-color: rgba(255, 255, 255, .14); color: rgba(245, 243, 250, .88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px) }
+.hero .pill:hover { background: rgba(30, 26, 44, .9) }
+.hero .lede { color: rgba(245, 243, 250, .82) }
