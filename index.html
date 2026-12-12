@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f1ea">
+<meta name="theme-color" content="#130f1f">
 <meta name="description" content="Derivative is a small, open source browser for Mac. Spaces for each part of your day, favorites at the top, and one bar for search and commands.">
 <title>Derivative — a browser for Mac</title>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -13,6 +13,20 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="math" aria-hidden="true">
+<span style="--x:6%;--y:14%;--s:22px;--d:0s">f′(x) = lim<sub>h→0</sub> (f(x+h) − f(x)) / h</span>
+<span style="--x:74%;--y:10%;--s:26px;--d:-3s">d/dx eˣ = eˣ</span>
+<span style="--x:66%;--y:82%;--s:22px;--d:-7s">∫ f′(x) dx = f(x) + C</span>
+<span style="--x:12%;--y:68%;--s:30px;--d:-11s">Δy / Δx</span>
+<span style="--x:86%;--y:44%;--s:24px;--d:-5s">∂f / ∂x</span>
+<span style="--x:22%;--y:90%;--s:18px;--d:-9s">d/dx sin x = cos x</span>
+<span style="--x:4%;--y:42%;--s:26px;--d:-13s">x² ↦ 2x</span>
+<span style="--x:52%;--y:5%;--s:20px;--d:-2s">dy/dx</span>
+<span style="--x:92%;--y:74%;--s:28px;--d:-6s">∇f</span>
+<span style="--x:40%;--y:94%;--s:22px;--d:-10s">π</span>
+<span style="--x:34%;--y:8%;--s:26px;--d:-4s">∞</span>
+</div>
 
 <header class="top wrap">
 <a class="brand" href="#" aria-label="Derivative home"><img src="assets/icon.svg" width="28" height="28" alt=""><span>Derivative</span></a>
@@ -21,6 +35,22 @@
 
 <main id="main">
 <section class="hero wrap">
+<svg class="intro" viewBox="0 0 1024 1024" role="img" aria-label="A curve is plotted, its tangent slides along it, and it becomes the Derivative d′.">
+<defs>
+<linearGradient id="dm" gradientUnits="userSpaceOnUse" x1="560" y1="220" x2="330" y2="800"><stop stop-color="#fff"/><stop offset="1" stop-color="#EADFFF"/></linearGradient>
+<linearGradient id="df" gradientUnits="userSpaceOnUse" x1="445" y1="445" x2="620" y2="560"><stop stop-color="#FFFAFD"/><stop offset="1" stop-color="#FFC8E2"/></linearGradient>
+</defs>
+<g class="graph">
+<path class="axis" d="M60 520H964M512 900V140" pathLength="1"/>
+<path class="curve" d="M80 640C220 640 260 300 420 330S600 760 760 640 900 380 944 360" pathLength="1"/>
+<g class="rider"><line x1="-150" y1="0" x2="150" y2="0"/><circle r="16"/></g>
+</g>
+<g class="mark" transform="translate(512 512) scale(0.9) translate(-495 -508)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path class="stem" d="M620 220V620A175 175 0 1 1 445 445" stroke="url(#dm)" stroke-width="104" pathLength="1"/>
+<path class="fold" d="M445 445C530 445 588 488 616 546" stroke="url(#df)" stroke-width="104" pathLength="1"/>
+<path class="prime" d="M748 228L718 322" stroke="url(#dm)" stroke-width="64.48" pathLength="1"/>
+</g>
+</svg>
 <h1>A browser that keeps your day in order.</h1>
 <div class="hero-side">
 <p>Derivative is a small, open source browser for Mac. Each part of your life gets its own Space, your favorite sites sit at the top, and one bar handles search, tabs and commands.</p>
