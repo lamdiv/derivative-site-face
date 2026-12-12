@@ -130,13 +130,13 @@ if (canvas) {
 
   resize();
   new ResizeObserver(() => { resize(); kick(); }).observe(canvas);
-  new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) kick(); }, { threshold: .15 }).observe(section);
-  section.addEventListener('pointermove', (e) => {
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) kick(); }, { threshold: .15 }).observe(section.parentElement);
+  section.parentElement.addEventListener('pointermove', (e) => {
     const r = canvas.getBoundingClientRect();
     mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; mouse.tk = 1;
     if (reduced) kick();
   });
-  section.addEventListener('pointerleave', () => { mouse.tk = 0; });
+  section.parentElement.addEventListener('pointerleave', () => { mouse.tk = 0; });
   if (reduced) {
     // One still frame, redrawn when the theme changes.
     new MutationObserver(kick).observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
