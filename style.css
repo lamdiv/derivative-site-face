@@ -41,29 +41,15 @@ body > :not(.aurora):not(.math) { position: relative; z-index: 1 }
 @keyframes drift2 { to { transform: translate(-12vw, -14vh) } }
 @keyframes drift3 { to { transform: translate(-18vw, 12vh) } }
 
-/* Calculus drifting in the background, like notes on a chalkboard. */
-.math { position: fixed; inset: 0; z-index: 0; pointer-events: none; font-family: var(--serif); font-style: italic; color: #fff }
-.math span { position: absolute; left: var(--x); top: var(--y); font-size: var(--s); white-space: nowrap; opacity: .11; animation: float 18s ease-in-out var(--d) infinite alternate }
-.math sub { font-size: .55em }
-@keyframes float { from { transform: translate(-10px, -6px) } to { transform: translate(14px, 10px); opacity: .17 } }
-
-/* The welcome's opening: a curve, its tangent sliding along, then the d′. */
+/* The d′ draws itself in as the page opens. */
 .intro { grid-column: 1 / -1; width: 150px; height: 150px; margin-bottom: 8px; overflow: visible; filter: drop-shadow(0 0 28px rgba(139, 92, 246, .8)) }
-.intro .graph { animation: gather .5s ease-in 1.5s forwards; transform-origin: 512px 512px }
-.intro .axis { fill: none; stroke: rgba(255,255,255,.3); stroke-width: 6; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .5s ease-out forwards }
-.intro .curve { fill: none; stroke: #fff; stroke-width: 22; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .9s ease-in-out .1s forwards }
-.intro .rider { offset-path: path("M80 640C220 640 260 300 420 330S600 760 760 640 900 380 944 360"); offset-rotate: auto; offset-distance: 8%; opacity: 0; animation: ride 1.1s ease-in-out .4s forwards }
-.intro .rider line { stroke: var(--glow); stroke-width: 12; stroke-linecap: round }
-.intro .rider circle { fill: #fff }
 .intro .mark path { stroke-dasharray: 1; stroke-dashoffset: 1 }
-.intro .stem { animation: draw .65s ease-in-out 1.6s forwards }
-.intro .fold { animation: draw .3s ease-out 2.15s forwards }
-.intro .prime { animation: draw .2s ease-out 2.4s forwards }
+.intro .stem { animation: draw .7s ease-in-out .15s forwards }
+.intro .fold { animation: draw .3s ease-out .75s forwards }
+.intro .prime { animation: draw .2s ease-out 1s forwards }
 @keyframes draw { to { stroke-dashoffset: 0 } }
-@keyframes ride { 0% { opacity: 0 } 10%, 90% { opacity: 1 } to { offset-distance: 92%; opacity: 1 } }
-@keyframes gather { to { opacity: 0; transform: scale(.5); filter: blur(10px) } }
 .hero h1, .hero-side { animation: rise .8s ease-out both }
-.hero h1 { animation-delay: 2.2s } .hero-side { animation-delay: 2.45s }
+.hero h1 { animation-delay: .5s } .hero-side { animation-delay: .7s }
 @keyframes rise { from { opacity: 0; transform: translateY(14px) } }
 a { color: inherit }
 img { display: block; max-width: 100%; height: auto }
@@ -123,8 +109,7 @@ h2 { font-size: clamp(32px, 3.6vw, 44px); line-height: 1.08 }
 .foot a:hover { color: var(--ink) }
 
 @media (prefers-reduced-motion: reduce) {
-  .aurora i, .math span, .intro *, .hero h1, .hero-side { animation: none !important }
-  .intro .graph { display: none }
+  .aurora i, .intro *, .hero h1, .hero-side { animation: none !important }
   .intro .mark path { stroke-dashoffset: 0 }
 }
 
