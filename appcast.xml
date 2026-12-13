@@ -13,9 +13,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <ns0:minimumSystemVersion>14.0</ns0:minimumSystemVersion>
             <ns0:hardwareRequirements>arm64</ns0:hardwareRequirements>
             <enclosure url="https://github.com/lamdiv/derivative/releases/download/v1.0.0/Derivative-1.0.0-macos-arm64.dmg" length="170073201" type="application/octet-stream" ns0:edSignature="5s5W+LwQEgDVUAtq3MOCtUFymA8Eq2O8zdqcg/UtdtN4h2It48GxiEuBwwK/qgs4KsAczdIwFkhaS53v8SxmDg=="></enclosure>
+            <ns0:deltas>
+                <enclosure url="https://github.com/lamdiv/derivative/releases/download/v1.0.0/Derivative14-13.delta" ns0:deltaFrom="13" length="651823" type="application/octet-stream" ns0:deltaFromSparkleExecutableSize="976432" ns0:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" ns0:edSignature="7O7JPCFZZS0EkVQihnw/Y06Z1i8miSQ3ZXdAHjbhdQ51oUAJaH6tgSkjprNxD7LU0pnZQU2c2p/Pq/oyTjuuCg=="></enclosure>
+            </ns0:deltas>
         </item>
-    </channel>
+        </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jf21AfWbkRumwBIDh2xjRF/aT9rG8SVJQx8X+3KulZl8wa8kobW2H3S7v9WqR8qwp78VJCguLQxPyGJDyQzWAw==
-length: 1293
+edSignature: O2b324maHfQeBlbZJ7xh7AVTsw6AAVRpkuZb+b998QAh0/M+/zMm4OndsMdZGfaMzLRzX9dBbsvhLOcfPOBNAg==
+length: 1747
 -->
