@@ -4,21 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Derivative</title>
         <item>
-            <title>0.1.0-preview.13</title>
-            <pubDate>Sun, 13 Dec 2026 13:28:31 -0500</pubDate>
+            <title>1.0.0</title>
+            <pubDate>Sun, 13 Dec 2026 17:40:52 -0500</pubDate>
             <link>https://derivativebrowser.com</link>
-            <ns0:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v0.1.0-preview.13</ns0:fullReleaseNotesLink>
-            <ns0:version>13</ns0:version>
-            <ns0:shortVersionString>0.1.0-preview.13</ns0:shortVersionString>
+            <ns0:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v1.0.0</ns0:fullReleaseNotesLink>
+            <ns0:version>14</ns0:version>
+            <ns0:shortVersionString>1.0.0</ns0:shortVersionString>
             <ns0:minimumSystemVersion>14.0</ns0:minimumSystemVersion>
             <ns0:hardwareRequirements>arm64</ns0:hardwareRequirements>
-            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.13/Derivative-0.1.0-preview.13-macos-arm64.dmg" length="170031854" type="application/octet-stream" ns0:edSignature="V41LPUPrYhS9pp8BBAW2tMHYVm94R1+g6OhNhkOpTuIbOdPp2Icn8ar2JfJpCN9HkmVDMXV1SJmrI88ulrtvBA=="></enclosure>
-            <ns0:deltas>
-                <enclosure url="https://github.com/lamdiv/derivative/releases/download/v0.1.0-preview.13/Derivative13-12.delta" ns0:deltaFrom="12" length="69384414" type="application/octet-stream" ns0:deltaFromSparkleExecutableSize="976432" ns0:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" ns0:edSignature="Njupyz2Z3icfMHq7gtpDZ3vuS1eiH/z8a0GR9akRzsFPTT2WfaeC/Yp1c2utYrPW4pTQTFIVAKeIIkI4ufpIBA=="></enclosure>
-            </ns0:deltas>
+            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v1.0.0/Derivative-1.0.0-macos-arm64.dmg" length="170073201" type="application/octet-stream" ns0:edSignature="5s5W+LwQEgDVUAtq3MOCtUFymA8Eq2O8zdqcg/UtdtN4h2It48GxiEuBwwK/qgs4KsAczdIwFkhaS53v8SxmDg=="></enclosure>
         </item>
-        </channel>
+    </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pQyc7HSpdIYXRfOOxTnQb0XSSsrLWdgXiuNHCxxP+a+Daip1zPzVGCbEfWo9ZPmT1Nny1+nRkbwH1RIGqqkJBg==
-length: 1815
+edSignature: jf21AfWbkRumwBIDh2xjRF/aT9rG8SVJQx8X+3KulZl8wa8kobW2H3S7v9WqR8qwp78VJCguLQxPyGJDyQzWAw==
+length: 1293
 -->
