@@ -4,21 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Derivative</title>
         <item>
-            <title>1.0.8</title>
-            <pubDate>Wed, 23 Dec 2026 23:04:14 -0500</pubDate>
+            <title>1.0.9</title>
+            <pubDate>Sat, 26 Dec 2026 14:56:02 -0500</pubDate>
             <link>https://derivativebrowser.com</link>
-            <ns0:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v1.0.8</ns0:fullReleaseNotesLink>
-            <ns0:version>30</ns0:version>
-            <ns0:shortVersionString>1.0.8</ns0:shortVersionString>
+            <ns0:fullReleaseNotesLink>https://github.com/lamdiv/derivative/releases/tag/v1.0.9</ns0:fullReleaseNotesLink>
+            <ns0:version>31</ns0:version>
+            <ns0:shortVersionString>1.0.9</ns0:shortVersionString>
             <ns0:minimumSystemVersion>14.0</ns0:minimumSystemVersion>
             <ns0:hardwareRequirements>arm64</ns0:hardwareRequirements>
-            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v1.0.8/Derivative-1.0.8-macos-arm64.dmg" length="147338767" type="application/octet-stream" ns0:edSignature="ZoS8T37zHuC/UBPWEM/OguKyGkxLrr+LsZWF7CHL2w0aAkR5Mc2K/9rtv40RfjlfA/M2/Mr408ZXx1mEqikkBg=="></enclosure>
+            <enclosure url="https://github.com/lamdiv/derivative/releases/download/v1.0.9/Derivative-1.0.9-macos-arm64.dmg" length="147342867" type="application/octet-stream" ns0:edSignature="CtJ7bExhyfnRD32xoE+pmVt8YAxsMV9x59UDPHiTOSd/CyWCHlmpVY4fcaGIvDXlxpjjFxOJ7QeZB6kigcY5Cw=="></enclosure>
             <ns0:deltas>
-                <enclosure url="https://github.com/lamdiv/derivative/releases/download/v1.0.8/Derivative30-29.delta" ns0:deltaFrom="29" length="532107" type="application/octet-stream" ns0:deltaFromSparkleExecutableSize="976432" ns0:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" ns0:edSignature="D3vRPmlgVn18vQbgITjGVDCCEuZ1gsN0tkC9/tJ3aH99qZe7LFXJtu3Vo//LOgczD6MEJjnx4E2OjUd5PvlyBQ=="></enclosure>
+                <enclosure url="https://github.com/lamdiv/derivative/releases/download/v1.0.9/Derivative31-30.delta" ns0:deltaFrom="30" length="635892" type="application/octet-stream" ns0:deltaFromSparkleExecutableSize="976432" ns0:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" ns0:edSignature="WvNK5F/TqLEOi87ELPF4ei8F8OWMxwq+SsoRf5eOMDtWjP82sHuH3uweHtqMHW1ZasUD60CIUK30mBf7niLdBg=="></enclosure>
             </ns0:deltas>
         </item>
         </channel>
 </rss><!-- sparkle-signatures:
-edSignature: U0YN6V/++ZarHdRNjekTa83D082f2gDl6Fg/GCfNVSGBjAjA1UbKSjz+joaNpHag8SVJWJXcaM5+GDCJwY+mDQ==
+edSignature: kVO7TR6ZUesH9snE8C1q2EOyDcV74ayhyZ5dOW60wFITAWnM0jRZ1pBqnv9TPz+rQSJqOTnOJuxxaTPDqOmEAQ==
 length: 1747
 -->
